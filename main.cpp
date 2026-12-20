@@ -9,7 +9,7 @@ int main(void) {
     window.update();
   }
 
-  CloseWindow();
+  window.close();
 
   return 0;
 }

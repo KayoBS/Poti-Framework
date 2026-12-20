@@ -6,5 +6,8 @@ void Window::init() {
 }
 
 void Window::update() {
+}
 
+void Window::close() {
+  CloseWindow();
 }

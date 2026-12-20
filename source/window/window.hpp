@@ -18,6 +18,7 @@ class Window {
 
 		void init();
     void update();
+    void close();
 		
 		void setScreenHeight(int screenHeight);
 		void setScreenWidth(int screenWidth);
