@@ -6,6 +6,9 @@ void Window::init() {
 }
 
 void Window::update() {
+  BeginDrawing();
+  ClearBackground(BLACK);
+  EndDrawing();
 }
 
 void Window::close() {
