@@ -30,9 +30,13 @@ class Animation : LayoutObject {
     Animation( std::string spriteSheetPath, Vector2 position, Vector2 size, Vector2 tileSize, int startFrame, int endFrame, float speed, float durationLeft );
     ~Animation();
 
-    //TODO
+    //TODO: adicionar outros métodos
     //getters
+    Texture2D getSpriteSheet();
+    float getSpeed();
+    
     //setters
+    void setSpeed(float speed);
 
     //special
     void play();

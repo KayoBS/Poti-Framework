@@ -53,6 +53,17 @@ void Animation::play() {
       {0, 0}, 0.0f, WHITE);
 }
 
-//TODO
+//TODO: adicionar outros métodos
 //getters
+Texture2D Animation::getSpriteSheet() {
+  return this->spriteSheet;
+}
+
+float Animation::getSpeed() {
+  return this->speed;
+}
+
 //setters
+void Animation::setSpeed(float speed) {
+  this->speed = speed;
+}

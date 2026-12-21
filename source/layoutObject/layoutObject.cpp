@@ -53,3 +53,4 @@ void LayoutObject::setOpacity( unsigned short int opacity ) {
 }
 
 //special
+//TODO: detecção de colisão
