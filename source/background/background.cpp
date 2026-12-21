@@ -1,9 +1,9 @@
-#include <Background.hpp>
+#include "background.hpp"
 #include <string>
 
 
-Beckground::Background() {}
-Beckground::Background(std::string path) {
+Background::Background() {}
+Background::Background(std::string path) {
 	this->image = LoadTexture(path.c_str());
 }
 
