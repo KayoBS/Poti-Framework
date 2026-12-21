@@ -3,7 +3,7 @@
 #include <raylib.h>
 #include <string>
 
-#include "../layoutObject/layoutObject.hpp"
+#include "../layoutObject.hpp"
 
 class Background : LayoutObject {
 	private:
