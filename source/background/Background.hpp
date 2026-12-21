@@ -3,7 +3,9 @@
 #include <raylib.h>
 #include <string>
 
-class Background {
+#include "../layoutObject/layoutObject.hpp"
+
+class Background : LayoutObject {
 	private:
 		Texture2D image;
 
