@@ -4,7 +4,7 @@
 #include <string>
 #include "../layoutObject.hpp"
 
-class Animation : LayoutObject {
+class Animation : public LayoutObject {
   private:
     Texture2D spriteSheet;
 
@@ -27,8 +27,10 @@ class Animation : LayoutObject {
     Rectangle animationFrame( int framesPerRow );
 
   public:
-    Animation( std::string spriteSheetPath, Vector2 position, Vector2 size, Vector2 tileSize, int startFrame, int endFrame, float speed, float durationLeft );
+    Animation( Vector2 position, Vector2 size, Vector2 tileSize, int startFrame, int endFrame, float speed, float durationLeft );
     ~Animation();
+
+    void init( std::string spriteSheetPath );
 
     //TODO: adicionar outros métodos
     //getters
