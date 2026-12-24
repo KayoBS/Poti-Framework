@@ -1,6 +1,11 @@
 #include "./animation.hpp"
 
-Animation::Animation( Vector2 position, Vector2 size,Vector2 tileSize, int startFrame, int endFrame, float speed, float durationLeft ) {
+Animation::Animation() {}
+Animation::~Animation() {
+  UnloadTexture(this->spriteSheet);
+}
+void Animation::init( std::string spriteSheetPath, Vector2 position, Vector2 size,Vector2 tileSize, int startFrame, int endFrame, float speed, float durationLeft ) {
+  this->spriteSheet = LoadTexture(spriteSheetPath.c_str());
   this->setPosition(position);
   this->setSize(size);
   this->tileSize = tileSize;
@@ -11,12 +16,6 @@ Animation::Animation( Vector2 position, Vector2 size,Vector2 tileSize, int start
   this->currentFrame = this->startFrame;
   this->speed = speed;
   this->durationLeft = durationLeft;
-}
-Animation::~Animation() {
-  UnloadTexture(this->spriteSheet);
-}
-void Animation::init( std::string spriteSheetPath ) {
-  this->spriteSheet = LoadTexture(spriteSheetPath.c_str());
 }
 
 //special -> PRIVATE

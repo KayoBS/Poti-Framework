@@ -27,10 +27,10 @@ class Animation : public LayoutObject {
     Rectangle animationFrame( int framesPerRow );
 
   public:
-    Animation( Vector2 position, Vector2 size, Vector2 tileSize, int startFrame, int endFrame, float speed, float durationLeft );
+    Animation();
     ~Animation();
 
-    void init( std::string spriteSheetPath );
+    void init( std::string spriteSheetPath, Vector2 position, Vector2 size, Vector2 tileSize, int startFrame, int endFrame, float speed, float durationLeft );
 
     //TODO: adicionar outros métodos
     //getters
